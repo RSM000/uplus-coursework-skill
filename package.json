@@ -1,0 +1,20 @@
+{
+  "name": "uplus-coursework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A generic agent skill for U+ coursework discovery, answer sync, verification, submission, and peer review.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "uplus-coursework": "scripts/uplus.cjs"
+  },
+  "scripts": {
+    "help": "node scripts/uplus.cjs help",
+    "test": "node scripts/selftest.cjs"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

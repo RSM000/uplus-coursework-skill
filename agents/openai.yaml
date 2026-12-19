@@ -1,0 +1,4 @@
+interface:
+  display_name: "U+ 课程作业助手"
+  short_description: "在 U+ 平台读取各科作业、准备答案、保存核对并按授权提交。"
+  default_prompt: "使用 $uplus-coursework 查看我的 U+ 待办作业并完成指定练习。"
